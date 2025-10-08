@@ -419,8 +419,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Burhan Ameer**
 - GitHub: [@Burhan-Ameer](https://github.com/Burhan-Ameer)
-- Email: [Your Email]
-- LinkedIn: [Your LinkedIn]
+- Email: [burhanameer2@gmail.com]
 
 ---
 
